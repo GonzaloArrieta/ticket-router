@@ -137,10 +137,13 @@ sino de un reclamo activo contra el operador logístico (correo/expreso).
 el seguimiento de la empresa de logística quedó tildado en la misma
 sucursal."
  
-**Excepción:** Si el cliente dice que pasaron más de 5 días desde
-la compra y el pedido no llegó, el ticket es `reclamo_envio` aunque
-no se sepa si el paquete fue despachado. Pasado ese plazo el reclamo
-es válido en cualquier etapa.
+**Excepción:** Si el cliente dice que pasaron más de 14 días corridos
+desde la compra y el pedido no llegó, el ticket es `reclamo_envio`
+aunque no se sepa si el paquete fue despachado. Pasado ese plazo el
+reclamo es válido en cualquier etapa.
+
+<!-- VALIDAR: 14 días es una estimación, no un dato operativo medido.
+Confirmar contra el tiempo real de entrega antes de usar en producción. -->
 
 ---
  
